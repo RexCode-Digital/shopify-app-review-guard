@@ -79,6 +79,7 @@ This is a preflight tool, not an approval or security guarantee. It cannot inspe
 
 ## Documentation
 
+- [Getting started](docs/getting-started.md)
 - [Evidence model](docs/evidence-model.md)
 - [Rule reference](docs/rule-reference.md)
 - [Next.js support](docs/nextjs-support.md)
